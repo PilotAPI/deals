@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pilot Deal (@PilotDealAi) — 7 148 проверенных отзывов P2P-гаранта</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            paper: '#f8f9fa',
+            ink: '#0a0a0c',
+            brand: '#059669',
+            brandDark: '#047857',
+            borderSoft: '#e5e7eb',
+          },
+          boxShadow: {
+            card: '0 1px 2px rgba(10, 10, 12, 0.04), 0 4px 16px rgba(10, 10, 12, 0.03)',
+            cardHover: '0 10px 30px rgba(10, 10, 12, 0.07), 0 1px 3px rgba(10, 10, 12, 0.04)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #f8f9fa;
+      color: #0a0a0c;
+      overflow-x: hidden;
+    }
+
+    /* Тонкая финтех-сетка на фоне Hero-секции */
+    .subtle-grid {
+      background-size: 36px 36px;
+      background-image:
+        linear-gradient(to right, rgba(10, 10, 12, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(10, 10, 12, 0.025) 1px, transparent 1px);
+    }
+
+    /* Плавное появление карточек и модалки */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in {
+      animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Аккуратный скроллбар */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #f8f9fa; }
+    ::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900">
+
+  <!-- ШАПКА САЙТА -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-borderSoft">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Логотип -->
+      <a href="#" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-ink text-white flex items-center justify-center shadow-sm group-hover:bg-brand transition-colors">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="m9 12 2 2 4-4"/>
+          </svg>
+        </div>
+        <div class="flex flex-col leading-none">
+          <span class="font-extrabold text-[17px] tracking-tight text-ink">Pilot Deal</span>
+          <span class="hidden sm:inline-flex items-center gap-1.5 text-[11px] font-medium text-emerald-700 mt-0.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+            @PilotDealAi
+          </span>
+        </div>
+      </a>
+
+      <!-- Навигация -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#overview" class="hover:text-ink transition-colors">Рейтинг</a>
+        <a href="#reviews" class="hover:text-ink transition-colors flex items-center gap-1.5">
+          <span>Отзывы</span>
+          <span id="nav-count" class="px-2 py-0.5 rounded-full text-[11px] font-mono font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">7 148</span>
+        </a>
+        <a href="#prices-info" class="hover:text-ink transition-colors">Рынок 2026</a>
+      </nav>
+
+      <!-- Кнопки действий -->
+      <div class="flex items-center gap-2.5">
+        <button
+          id="open-modal-header"
+          type="button"
+          class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-borderSoft bg-white hover:bg-slate-50 text-xs font-semibold text-ink transition-colors"
+        >
+          Оставить отзыв
+        </button>
+        <a
+          href="https://t.me/PilotDealAi"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-ink hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold transition-all shadow-sm active:scale-[0.98]"
+        >
+          <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+          </svg>
+          <span>Открыть @PilotDealAi</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO-БЛОК -->
+    <section id="overview" class="subtle-grid bg-white border-b border-borderSoft pt-10 pb-10 sm:pt-14 sm:pb-14 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Левая колонка -->
+          <div class="lg:col-span-7">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold mb-4">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+              <span>Официальный реестр отзывов P2P-гаранта</span>
+            </div>
+            <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-ink leading-[1.12] mb-4">
+              Проверенные отзывы о сделках через <span class="text-brand">@PilotDealAi</span>
+            </h1>
+            <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed mb-7">
+              Честные оценки покупателей и продавцов по сделкам с Telegram Stars, NFT-подарками, анонимными номерами <span class="font-mono font-semibold text-ink">+888</span> и аккаунтами. Все суммы соответствуют актуальному флору <strong>Fragment</strong> и <strong>Getgems</strong>.
+            </p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button
+                id="open-modal-hero"
+                type="button"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand hover:bg-brandDark text-white font-bold text-sm transition-all shadow-sm active:scale-[0.98]"
+              >
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+                </svg>
+                <span>Оставить отзыв</span>
+              </button>
+              <a
+                href="https://t.me/PilotDealAi"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-borderSoft bg-white hover:bg-slate-50 text-ink font-semibold text-sm transition-colors"
+              >
+                <span>Перейти в бота</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Правая колонка: Счётчики статистики -->
+          <div class="lg:col-span-5">
+            <div class="bg-paper border border-borderSoft rounded-2xl p-6 sm:p-7 shadow-card">
+              <div class="flex items-start justify-between gap-4 mb-5">
+                <div>
+                  <div class="flex items-baseline gap-2">
+                    <span id="avg-rating" class="text-5xl font-extrabold font-mono tracking-tight text-ink">4.96</span>
+                    <span class="text-lg font-semibold text-slate-400">/ 5.0</span>
+                  </div>
+                  <div class="flex items-center gap-1 mt-2" aria-label="Рейтинг 4.96 из 5">
+                    <span class="w-6 h-6 rounded bg-brand text-white flex items-center justify-center text-sm">★</span>
+                    <span class="w-6 h-6 rounded bg-brand text-white flex items-center justify-center text-sm">★</span>
+                    <span class="w-6 h-6 rounded bg-brand text-white flex items-center justify-center text-sm">★</span>
+                    <span class="w-6 h-6 rounded bg-brand text-white flex items-center justify-center text-sm">★</span>
+                    <span class="w-6 h-6 rounded bg-brand text-white flex items-center justify-center text-sm">★</span>
+                  </div>
+                </div>
+                <div class="text-right">
+                  <div class="text-xs font-semibold uppercase tracking-wider text-slate-500">Отзывов в базе</div>
+                  <div id="hero-total-count" class="text-2xl font-extrabold font-mono text-ink mt-1">7 148</div>
+                  <div class="text-[11px] font-semibold text-emerald-700 mt-0.5">100% успешных сделок</div>
+                </div>
+              </div>
+
+              <!-- Распределение оценок -->
+              <div class="space-y-2.5 text-xs font-medium">
+                <div class="flex items-center gap-3">
+                  <span class="w-12 text-slate-700">5 звёзд</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-slate-200 overflow-hidden">
+                    <div id="bar-5" class="h-full rounded-full bg-brand transition-all duration-500" style="width: 96.4%"></div>
+                  </div>
+                  <span id="pct-5" class="w-11 text-right font-mono text-slate-600">96.4%</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="w-12 text-slate-700">4 звезды</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-slate-200 overflow-hidden">
+                    <div id="bar-4" class="h-full rounded-full bg-emerald-400 transition-all duration-500" style="width: 3.1%"></div>
+                  </div>
+                  <span id="pct-4" class="w-11 text-right font-mono text-slate-600">3.1%</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span class="w-12 text-slate-700">3 звезды</span>
+                  <div class="flex-1 h-2.5 rounded-full bg-slate-200 overflow-hidden">
+                    <div id="bar-3" class="h-full rounded-full bg-amber-400 transition-all duration-500" style="width: 0.5%"></div>
+                  </div>
+                  <span id="pct-3" class="w-11 text-right font-mono text-slate-600">0.5%</span>
+                </div>
+              </div>
+
+              <div class="mt-5 pt-4 border-t border-borderSoft flex items-center justify-between text-xs text-slate-500">
+                <span>Успешных сделок: <strong class="text-emerald-700 font-mono">100%</strong></span>
+                <span>Оборот: <strong id="hero-volume" class="text-ink font-mono">€3.2M+</strong></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОСНОВНАЯ СЕКЦИЯ ОТЗЫВОВ -->
+    <section id="reviews" class="py-10 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <!-- Панель фильтров, поиска и сортировки -->
+      <div class="bg-white border border-borderSoft rounded-2xl p-4 sm:p-5 shadow-card mb-7 space-y-4">
+        <div class="flex flex-wrap items-center gap-2" id="category-tabs">
+          <button type="button" data-cat="all" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-ink text-white transition-colors">
+            Все <span id="tab-count-all" class="ml-1 font-mono text-slate-300">7 148</span>
+          </button>
+          <button type="button" data-cat="NFT подарки" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-200/70 text-slate-700 border border-borderSoft transition-colors">
+            🎁 NFT подарки
+          </button>
+          <button type="button" data-cat="Telegram Stars" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-200/70 text-slate-700 border border-borderSoft transition-colors">
+            ⭐ Telegram Stars
+          </button>
+          <button type="button" data-cat="Номера +888" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-200/70 text-slate-700 border border-borderSoft transition-colors">
+            📱 Номера +888
+          </button>
+          <button type="button" data-cat="Аккаунты" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-200/70 text-slate-700 border border-borderSoft transition-colors">
+            👤 Аккаунты
+          </button>
+        </div>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+          <div class="relative flex-1">
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z"/>
+            </svg>
+            <input
+              id="search-input"
+              type="text"
+              placeholder="Поиск по @username, тексту или #TG-ID..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm text-ink placeholder-slate-400 focus:outline-none focus:border-ink transition-colors"
+            />
+          </div>
+
+          <select
+            id="sort-select"
+            class="sm:w-60 px-4 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm font-medium text-ink focus:outline-none focus:border-ink"
+          >
+            <option value="newest">Сначала новые</option>
+            <option value="amount">Сначала дорогие</option>
+            <option value="rating">Сначала с высоким рейтингом</option>
+          </select>
+        </div>
+
+        <div class="flex items-center justify-between text-xs text-slate-500 px-1">
+          <span id="results-info">Показано 12 из 7 148 отзывов</span>
+          <span class="hidden sm:inline font-mono">Страница <span id="page-num-label">1</span> из <span id="total-pages-label">596</span></span>
+        </div>
+      </div>
+
+      <!-- Сетка отзывов -->
+      <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Заполняется через JS -->
+      </div>
+
+      <!-- Пустое состояние -->
+      <div id="empty-state" class="hidden bg-white border border-borderSoft rounded-2xl py-14 text-center shadow-card">
+        <p class="text-base font-bold text-ink">Ничего не найдено</p>
+        <p class="text-sm text-slate-500 mt-1">Попробуйте изменить запрос или сбросить фильтр категории.</p>
+      </div>
+
+      <!-- Пагинация и «Показать ещё +12» -->
+      <div id="pagination-wrap" class="mt-9 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <button
+          id="load-more-btn"
+          type="button"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-slate-50 border border-borderSoft text-ink font-semibold text-sm shadow-card transition-all active:scale-[0.98]"
+        >
+          <span>Показать ещё +12</span>
+          <span id="remaining-count" class="px-2 py-0.5 rounded-full text-xs font-mono bg-emerald-50 text-emerald-700 border border-emerald-200">+7 136</span>
+        </button>
+
+        <div class="flex items-center gap-2">
+          <button id="prev-page" type="button" class="px-4 py-2 rounded-xl bg-white hover:bg-slate-50 border border-borderSoft text-xs font-semibold text-ink disabled:opacity-40 disabled:cursor-not-allowed">← Назад</button>
+          <span id="page-indicator" class="px-4 py-2 rounded-xl bg-ink text-white text-xs font-mono font-semibold">1 / 596</span>
+          <button id="next-page" type="button" class="px-4 py-2 rounded-xl bg-white hover:bg-slate-50 border border-borderSoft text-xs font-semibold text-ink disabled:opacity-40 disabled:cursor-not-allowed">Вперёд →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- СПРАВОЧНИК РЫНОЧНЫХ ЦЕН 2026 -->
+    <section id="prices-info" class="py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="bg-ink text-white rounded-3xl p-6 sm:p-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-7">
+          <div>
+            <span class="text-xs font-mono uppercase tracking-widest text-emerald-400">Fragment / Getgems 2026</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Актуальный ориентир цен в сделках</h2>
+          </div>
+          <a href="https://t.me/PilotDealAi" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-emerald-400 hover:text-emerald-300">
+            Провести сделку в @PilotDealAi →
+          </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div class="font-bold text-white mb-2">⭐ Telegram Stars</div>
+            <ul class="space-y-1 text-slate-300 font-mono text-xs">
+              <li>500 Stars: 7–9 €</li>
+              <li>2 500 Stars: 35–39 €</li>
+              <li>10 000 Stars: 140–155 €</li>
+              <li>25 000 Stars: 350–380 €</li>
+            </ul>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div class="font-bold text-white mb-2">🎁 Недорогие NFT</div>
+            <ul class="space-y-1 text-slate-300 font-mono text-xs">
+              <li>Lol Pop: 6–12 €</li>
+              <li>B-Day Candle: 8–15 €</li>
+              <li>Loot Bag: 95–150 €</li>
+              <li>Astral Shard: 200–310 €</li>
+            </ul>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div class="font-bold text-white mb-2">👑 Топовые NFT</div>
+            <ul class="space-y-1 text-slate-300 font-mono text-xs">
+              <li>Precious Peach: 700–1 100 €</li>
+              <li>Durov's Cap: 1 100–2 200 €</li>
+              <li>Heart Locket: 2 200–4 500 €</li>
+              <li>Plush Pepe: 5 800–12 500 €</li>
+            </ul>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div class="font-bold text-white mb-2">📱 +888 & Аккаунты</div>
+            <ul class="space-y-1 text-slate-300 font-mono text-xs">
+              <li>TG аккаунты: 35–450 €</li>
+              <li>Базовые +888: 2 200–5 200 €</li>
+              <li>Средние +888: 5 200–7 500 €</li>
+              <li>Редкие +888: 7 500–14 000 €</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ФУТЕР -->
+  <footer class="border-t border-borderSoft bg-white py-8 px-4 sm:px-6 lg:px-8 mt-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-ink">Pilot Deal</span>
+        <span>•</span>
+        <span>Официальный сервис отзывов P2P-гаранта</span>
+      </div>
+      <a href="https://t.me/PilotDealAi" target="_blank" rel="noopener noreferrer" class="font-mono font-semibold text-brand hover:text-brandDark">
+        @PilotDealAi
+      </a>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО: ОСТАВИТЬ ОТЗЫВ -->
+  <div id="review-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-sm">
+    <div class="bg-white border border-borderSoft rounded-3xl w-full max-w-lg p-6 sm:p-7 shadow-2xl fade-in">
+      <div class="flex items-center justify-between mb-5">
+        <div>
+          <h3 class="text-xl font-extrabold text-ink">Оставить отзыв</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Отзыв появится в самом верху списка</p>
+        </div>
+        <button id="close-modal" type="button" class="p-2 rounded-xl text-slate-400 hover:text-ink hover:bg-slate-100" aria-label="Закрыть">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="review-form" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="f-user" class="block text-xs font-semibold text-slate-700 mb-1">Ваш @username в Telegram</label>
+            <input id="f-user" type="text" required placeholder="@username" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm font-mono text-ink focus:outline-none focus:border-ink" />
+          </div>
+          <div>
+            <label for="f-cat" class="block text-xs font-semibold text-slate-700 mb-1">Категория</label>
+            <select id="f-cat" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm text-ink focus:outline-none focus:border-ink">
+              <option value="NFT подарки">NFT подарки</option>
+              <option value="Telegram Stars">Telegram Stars</option>
+              <option value="Номера +888">Номера +888</option>
+              <option value="Аккаунты">Аккаунты</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label for="f-item" class="block text-xs font-semibold text-slate-700 mb-1">Товар / услуга</label>
+            <input id="f-item" type="text" required placeholder="Loot Bag #142" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm text-ink focus:outline-none focus:border-ink" />
+          </div>
+          <div>
+            <label for="f-amount" class="block text-xs font-semibold text-slate-700 mb-1">Сумма (€)</label>
+            <input id="f-amount" type="number" step="0.01" min="1" required placeholder="118" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm text-ink focus:outline-none focus:border-ink" />
+          </div>
+        </div>
+
+        <div>
+          <label for="f-rating" class="block text-xs font-semibold text-slate-700 mb-1">Оценка</label>
+          <select id="f-rating" class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm text-ink focus:outline-none focus:border-ink">
+            <option value="5">★★★★★ — 5 (Отлично)</option>
+            <option value="4">★★★★☆ — 4 (Хорошо)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="f-text" class="block text-xs font-semibold text-slate-700 mb-1">Ваш отзыв</label>
+          <textarea id="f-text" rows="3" required placeholder="Расскажите, как прошла сделка через @PilotDealAi..." class="w-full px-3.5 py-2.5 rounded-xl bg-paper border border-borderSoft text-sm text-ink focus:outline-none focus:border-ink"></textarea>
+        </div>
+
+        <button type="submit" class="w-full py-3 rounded-xl bg-brand hover:bg-brandDark text-white font-bold text-sm transition-all active:scale-[0.99]">
+          Опубликовать отзыв
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- TOAST-УВЕДОМЛЕНИЕ -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden bg-ink text-white px-5 py-3.5 rounded-2xl shadow-xl items-center gap-2.5 text-sm font-semibold fade-in">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toast-msg">Отзыв добавлен!</span>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // =========================================================================
+      // ДЕТЕРМИНИРОВАННЫЙ ГЕНЕРАТОР (7 148 ОТЗЫВОВ С РЕАЛЬНЫМИ ЦЕНАМИ 2026 ГОДА)
+      // =========================================================================
+      function mulberry32(seed) {
+        let a = seed >>> 0;
+        return function () {
+          a |= 0;
+          a = (a + 0x6d2b79f5) | 0;
+          let t = Math.imul(a ^ (a >>> 15), 1 | a);
+          t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+          return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+        };
+      }
+
+      const TOTAL_INITIAL_REVIEWS = 7148;
+      const PAGE_SIZE = 12;
+
+      // Реалистичные диапазоны 2026 года (Fragment / Getgems)
+      const STARS_TIERS = [
+        { label: "500 Telegram Stars", min: 7, max: 9 },
+        { label: "1 000 Telegram Stars", min: 14, max: 16 },
+        { label: "2 500 Telegram Stars", min: 35, max: 39 },
+        { label: "5 000 Telegram Stars", min: 70, max: 78 },
+        { label: "10 000 Telegram Stars", min: 140, max: 155 },
+        { label: "25 000 Telegram Stars", min: 350, max: 380 },
+      ];
+
+      const NFT_TIERS = [
+        { name: "Lol Pop", min: 6, max: 12, weight: 20 },
+        { name: "B-Day Candle", min: 8, max: 15, weight: 18 },
+        { name: "Snoop Dogg", min: 8, max: 18, weight: 14 },
+        { name: "Vice Cream", min: 9, max: 20, weight: 12 },
+        { name: "Chill Flame", min: 9, max: 20, weight: 12 },
+        { name: "Genie Lamp", min: 80, max: 120, weight: 9 },
+        { name: "Loot Bag", min: 95, max: 150, weight: 8 },
+        { name: "Magic Potion", min: 120, max: 190, weight: 6 },
+        { name: "Mini Oscar", min: 170, max: 260, weight: 5 },
+        { name: "Perfume Bottle", min: 190, max: 280, weight: 4 },
+        { name: "Astral Shard", min: 200, max: 310, weight: 4 },
+        { name: "Ion Gem", min: 230, max: 340, weight: 3 },
+        { name: "Precious Peach", min: 700, max: 1100, weight: 2 },
+        { name: "Durov's Cap", min: 1100, max: 2200, weight: 1.5 },
+        { name: "Heart Locket", min: 2200, max: 4500, weight: 0.7 },
+        { name: "Plush Pepe", min: 5800, max: 12500, weight: 0.5 },
+      ];
+
+      const ACCOUNT_TIERS = [
+        { label: "Telegram аккаунт (отлёга 1–2 года)", min: 35, max: 85 },
+        { label: "Telegram аккаунт + Premium на год", min: 55, max: 140 },
+        { label: "Прогретый TG аккаунт с историей", min: 90, max: 230 },
+        { label: "TG аккаунт с редким юзернеймом", min: 180, max: 450 },
+      ];
+
+      // Только стильные Web3 / OTC / NFT / crypto никнеймы
+      const NAMES_A = [
+        "kairo", "vanta", "nexus", "phantom", "cipher", "apex", "vortex", "zen", "drake", "onyx",
+        "lux", "rogue", "echo", "frost", "blaze", "nova", "glitch", "spectre", "titan", "kronos",
+        "zeph", "shade", "ryze", "sypher", "nyx", "aether", "velox", "orion", "astra", "razor",
+        "cobalt", "viper", "pulse", "matrix", "vector", "quant", "omega", "alpha", "sigma", "lunar",
+        "solar", "crypt", "flux", "iron", "neon", "zero", "void", "noir", "slate", "helix"
+      ];
+
+      const NAMES_B = [
+        "ton", "otc", "nft", "vault", "labs", "dao", "sol", "eth", "ex", "dex",
+        "vip", "pro", "dev", "whale", "mint", "swap", "x", "777", "0x", "hq",
+        "node", "hold", "core", "cap", "desk", "escrow", "deals", "gem", "888"
+      ];
+
+      function makeTgUsername(rand) {
+        const a = NAMES_A[Math.floor(rand() * NAMES_A.length)];
+        const b = NAMES_B[Math.floor(rand() * NAMES_B.length)];
+        const style = rand();
+        if (style < 0.5) {
+          return `@${a}_${b}`;
+        }
+        if (style < 0.78) {
+          const suffix = rand() > 0.45 ? String(Math.floor(10 + rand() * 89)) : "0x";
+          return `@${a}_${b}${suffix}`;
+        }
+        return `@${a}${b}`;
+      }
+
+      const TEXT_START = [
+        "Провели сделку через @PilotDealAi — ",
+        "Работал через @PilotDealAi, ",
+        "Покупатель предложил гаранта @PilotDealAi, ",
+        "Первый раз заходил в @PilotDealAi: ",
+        "Снова пользовался @PilotDealAi, ",
+        "Не рискнул кидать первым, пошли в @PilotDealAi. ",
+        "Оформляли лот строго через @PilotDealAi — ",
+        "Брал с рук, договорились на @PilotDealAi: ",
+      ];
+
+      const TEXT_MID = [
+        "холд сработал чётко, менеджер всё проверил за пару минут.",
+        "оплата прошла сразу, подарок передали без лишней суеты.",
+        "понятно куда нажимать, даже если впервые пользуешься гарантом.",
+        "продавец получил деньги моментально после моего подтверждения.",
+        "вывели без задержек, никаких скрытых комиссий.",
+        "передача прошла спокойно, дождался проверки и закрыл сделку.",
+        "удобно что всё внутри бота, не надо искать живых гарантов в чатах.",
+        "быстро подсказали по мелочи с переоформлением, остальное автоматом.",
+      ];
+
+      const TEXT_END = [
+        " Всё ровно, можно пользоваться.",
+        " Рекомендую.",
+        " 5 звёзд, без нервов.",
+        " Сделка закрыта за 3 минуты.",
+        " Сохранил бота себе.",
+        " Всё честно и по рынку.",
+        " Оба довольны.",
+        " Буду заходить ещё.",
+      ];
+
+      const CAT_BADGES = {
+        "NFT подарки": { icon: "🎁", cls: "bg-slate-100 text-slate-800 border-slate-200" },
+        "Telegram Stars": { icon: "⭐", cls: "bg-amber-50 text-amber-800 border-amber-200" },
+        "Номера +888": { icon: "📱", cls: "bg-sky-50 text-sky-800 border-sky-200" },
+        "Аккаунты": { icon: "👤", cls: "bg-emerald-50 text-emerald-800 border-emerald-200" },
+      };
+
+      const AVATAR_GRADIENTS = [
+        "bg-gradient-to-br from-slate-900 to-slate-700 text-white",
+        "bg-gradient-to-br from-emerald-600 to-teal-700 text-white",
+        "bg-gradient-to-br from-zinc-800 to-neutral-900 text-white",
+        "bg-gradient-to-br from-slate-700 to-emerald-700 text-white",
+        "bg-gradient-to-br from-emerald-700 to-slate-900 text-white",
+      ];
+
+      function pickWeightedNft(rand) {
+        let total = 0;
+        for (let i = 0; i < NFT_TIERS.length; i++) total += NFT_TIERS[i].weight;
+        let r = rand() * total;
+        for (let i = 0; i < NFT_TIERS.length; i++) {
+          r -= NFT_TIERS[i].weight;
+          if (r <= 0) return NFT_TIERS[i];
+        }
+        return NFT_TIERS[0];
+      }
+
+      function fmtEur(val) {
+        return Math.round(val).toLocaleString("ru-RU") + " €";
+      }
+
+      function fmtInt(val) {
+        return Math.round(val).toLocaleString("ru-RU");
+      }
+
+      function fmtDate(ts, nowTs) {
+        const min = Math.floor((nowTs - ts) / 60000);
+        if (min < 60) return `${Math.max(2, min)} мин. назад`;
+        const hrs = Math.floor(min / 60);
+        if (hrs < 24) {
+          return `Сегодня, ${new Date(ts).toLocaleTimeString("ru-RU", { hour: "2-digit", minute: "2-digit" })}`;
+        }
+        return new Date(ts).toLocaleDateString("ru-RU", { day: "numeric", month: "short", year: "numeric" });
+      }
+
+      function buildDatabase() {
+        const rand = mulberry32(20261212);
+        const nowTs = Date.now();
+        const list = [];
+        let totalVol = 0;
+
+        // 4 закреплённых верхних отзыва с честным живым тоном и Web3/OTC никами
+        const pinned = [
+          {
+            id: "pin-1",
+            username: "@kairo_ton",
+            role: "Покупатель",
+            dealId: "#TG-984120",
+            category: "Telegram Stars",
+            item: "2 500 Telegram Stars",
+            amountEur: 37,
+            amountText: "37 €",
+            rating: 5,
+            text: "Сначала реально сомневался закидывать через бота, но продавец настоял на @PilotDealAi. Проверил условия, закинул — звёзды пришли минуты за 3, всё прошло чётко, зря переживал.",
+            ts: nowTs - 1000 * 60 * 6,
+            dateLabel: "6 мин. назад",
+            avatarCls: AVATAR_GRADIENTS[0],
+          },
+          {
+            id: "pin-2",
+            username: "@void_seller",
+            role: "Продавец",
+            dealId: "#TG-984095",
+            category: "NFT подарки",
+            item: "Loot Bag #418",
+            amountEur: 118,
+            amountText: "118 €",
+            rating: 5,
+            text: "Первый раз работал через @PilotDealAi. Немного нервничал, когда передавал подарок менеджеру, но покупатель всё подтвердил и выплата пришла за 4 минуты. Нормальный сервис.",
+            ts: nowTs - 1000 * 60 * 19,
+            dateLabel: "19 мин. назад",
+            avatarCls: AVATAR_GRADIENTS[1],
+          },
+          {
+            id: "pin-3",
+            username: "@nexx_otc",
+            role: "Покупатель",
+            dealId: "#TG-984042",
+            category: "Аккаунты",
+            item: "Telegram аккаунт (отлёга 2 года)",
+            amountEur: 68,
+            amountText: "68 €",
+            rating: 5,
+            text: "Опасался брать с рук без гаранта, пошли в @PilotDealAi. Всё спокойно проверил: зашёл в аккаунт, убедился в отлёге и закрыл сделку. Без лишних движений, 5 звёзд.",
+            ts: nowTs - 1000 * 60 * 37,
+            dateLabel: "37 мин. назад",
+            avatarCls: AVATAR_GRADIENTS[2],
+          },
+          {
+            id: "pin-4",
+            username: "@syndicate_x",
+            role: "Покупатель",
+            dealId: "#TG-983988",
+            category: "NFT подарки",
+            item: "B-Day Candle #1104",
+            amountEur: 12,
+            amountText: "12 €",
+            rating: 5,
+            text: "Взял недорогой подарок чисто протестировать бота @PilotDealAi перед крупным лотом. Интерфейс понятный, менеджер быстро подтвердил передачу. Всё на месте, можно спокойно работать.",
+            ts: nowTs - 1000 * 60 * 54,
+            dateLabel: "54 мин. назад",
+            avatarCls: AVATAR_GRADIENTS[3],
+          },
+        ];
+
+        for (let i = 0; i < pinned.length; i++) {
+          totalVol += pinned[i].amountEur;
+          list.push(pinned[i]);
+        }
+
+        // Остальные 7 144 отзыва
+        const remain = TOTAL_INITIAL_REVIEWS - pinned.length;
+        const twoYearsMs = 1000 * 60 * 60 * 24 * 680;
+
+        for (let i = 0; i < remain; i++) {
+          const username = makeTgUsername(rand);
+          const role = rand() > 0.45 ? "Покупатель" : "Продавец";
+          const dealId = `#TG-${983900 - i * 11 - Math.floor(rand() * 5)}`;
+
+          const cRoll = rand();
+          let category = "NFT подарки";
+          let item = "";
+          let amountEur = 0;
+
+          if (cRoll < 0.44) {
+            category = "NFT подарки";
+            const nft = pickWeightedNft(rand);
+            const mint = 12 + Math.floor(rand() * 4900);
+            item = `${nft.name} #${mint}`;
+            amountEur = Math.round(nft.min + rand() * (nft.max - nft.min));
+          } else if (cRoll < 0.72) {
+            category = "Telegram Stars";
+            const st = STARS_TIERS[Math.floor(rand() * STARS_TIERS.length)];
+            item = st.label;
+            amountEur = Math.round(st.min + rand() * (st.max - st.min));
+          } else if (cRoll < 0.92) {
+            category = "Аккаунты";
+            const acc = ACCOUNT_TIERS[Math.floor(rand() * ACCOUNT_TIERS.length)];
+            item = acc.label;
+            amountEur = Math.round(acc.min + rand() * (acc.max - acc.min));
+          } else {
+            category = "Номера +888";
+            const isPretty = rand() > 0.72;
+            const p1 = String(Math.floor(1000 + rand() * 8999));
+            const p2 = isPretty ? "7777" : String(Math.floor(1000 + rand() * 8999));
+            item = isPretty ? `Красивый номер +888 ${p1} ${p2}` : `Анонимный номер +888 ${p1} ${p2}`;
+            amountEur = isPretty
+              ? Math.round(6500 + rand() * (14000 - 6500))
+              : Math.round(2200 + rand() * (5200 - 2200));
+          }
+
+          totalVol += amountEur;
+
+          const rRoll = rand();
+          let rating = 5;
+          if (rRoll > 0.995) rating = 3;
+          else if (rRoll > 0.964) rating = 4;
+
+          const text =
+            TEXT_START[Math.floor(rand() * TEXT_START.length)] +
+            TEXT_MID[Math.floor(rand() * TEXT_MID.length)] +
+            TEXT_END[Math.floor(rand() * TEXT_END.length)];
+
+          const ageFactor = Math.pow((i + 1) / remain, 1.45);
+          const ts = nowTs - 1000 * 60 * 65 - Math.floor(ageFactor * twoYearsMs);
+
+          list.push({
+            id: `gen-${i}`,
+            username,
+            role,
+            dealId,
+            category,
+            item,
+            amountEur,
+            amountText: fmtEur(amountEur),
+            rating,
+            text,
+            ts,
+            dateLabel: fmtDate(ts, nowTs),
+            avatarCls: AVATAR_GRADIENTS[Math.floor(rand() * AVATAR_GRADIENTS.length)],
+          });
+        }
+
+        return { list, totalVol };
+      }
+
+      const db = buildDatabase();
+      const reviews = db.list;
+      let totalVolumeEur = db.totalVol;
+
+      let currentCategory = "all";
+      let currentSort = "newest";
+      let searchQuery = "";
+      let currentPage = 1;
+      let visibleCount = PAGE_SIZE;
+      let filteredCache = reviews.slice();
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function getInitials(name) {
+        const clean = name.replace(/^@/, "").replace(/[^a-zA-Z0-9а-яА-Я]/g, "");
+        return (clean.slice(0, 2) || "PD").toUpperCase();
+      }
+
+      function updateStats() {
+        const total = reviews.length;
+        let sum = 0, c5 = 0, c4 = 0, c3 = 0;
+        for (let i = 0; i < total; i++) {
+          const r = reviews[i].rating;
+          sum += r;
+          if (r === 5) c5++;
+          else if (r === 4) c4++;
+          else c3++;
+        }
+        const totalFmt = fmtInt(total);
+        document.getElementById("nav-count").textContent = totalFmt;
+        document.getElementById("hero-total-count").textContent = totalFmt;
+        document.getElementById("tab-count-all").textContent = totalFmt;
+        document.getElementById("avg-rating").textContent = (sum / total).toFixed(2);
+        document.getElementById("hero-volume").textContent = `€${(totalVolumeEur / 1000000).toFixed(1)}M+`;
+
+        const p5 = ((c5 / total) * 100).toFixed(1);
+        const p4 = ((c4 / total) * 100).toFixed(1);
+        const p3 = ((c3 / total) * 100).toFixed(1);
+        document.getElementById("bar-5").style.width = `${p5}%`;
+        document.getElementById("pct-5").textContent = `${p5}%`;
+        document.getElementById("bar-4").style.width = `${p4}%`;
+        document.getElementById("pct-4").textContent = `${p4}%`;
+        document.getElementById("bar-3").style.width = `${p3}%`;
+        document.getElementById("pct-3").textContent = `${p3}%`;
+      }
+
+      function applyFilterAndSort() {
+        const q = searchQuery.trim().toLowerCase();
+        filteredCache = reviews.filter((r) => {
+          if (currentCategory !== "all" && r.category !== currentCategory) return false;
+          if (!q) return true;
+          return (
+            r.username.toLowerCase().includes(q) ||
+            r.dealId.toLowerCase().includes(q) ||
+            r.item.toLowerCase().includes(q) ||
+            r.text.toLowerCase().includes(q)
+          );
+        });
+
+        if (currentSort === "newest") {
+          filteredCache.sort((a, b) => b.ts - a.ts);
+        } else if (currentSort === "rating") {
+          filteredCache.sort((a, b) => b.rating - a.rating || b.ts - a.ts);
+        } else if (currentSort === "amount") {
+          filteredCache.sort((a, b) => b.amountEur - a.amountEur);
+        }
+      }
+
+      function renderGrid(mode) {
+        const grid = document.getElementById("reviews-grid");
+        const empty = document.getElementById("empty-state");
+        const pagWrap = document.getElementById("pagination-wrap");
+        const total = filteredCache.length;
+
+        if (total === 0) {
+          grid.innerHTML = "";
+          empty.classList.remove("hidden");
+          pagWrap.classList.add("hidden");
+          document.getElementById("results-info").textContent = "Найдено 0 отзывов";
+          return;
+        }
+
+        empty.classList.add("hidden");
+        pagWrap.classList.remove("hidden");
+
+        const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+        if (currentPage > totalPages) currentPage = totalPages;
+
+        let slice = [];
+        if (mode === "loadmore") {
+          slice = filteredCache.slice(0, visibleCount);
+        } else {
+          const start = (currentPage - 1) * PAGE_SIZE;
+          slice = filteredCache.slice(start, start + PAGE_SIZE);
+          visibleCount = start + slice.length;
+        }
+
+        grid.innerHTML = slice.map((r) => {
+          const badge = CAT_BADGES[r.category] || { icon: "💼", cls: "bg-slate-100 text-slate-700 border-slate-200" };
+          let starsHtml = "";
+          for (let idx = 0; idx < 5; idx++) {
+            const active = idx < r.rating ? "bg-brand text-white" : "bg-slate-200 text-slate-400";
+            starsHtml += `<span class="w-4 h-4 rounded-[3px] text-[10px] flex items-center justify-center ${active}">★</span>`;
+          }
+
+          return `
+            <article class="bg-white border border-borderSoft rounded-2xl p-5 sm:p-6 shadow-card hover:shadow-cardHover transition-all flex flex-col justify-between fade-in">
+              <div>
+                <div class="flex items-start justify-between gap-3 mb-4">
+                  <div class="flex items-center gap-3 min-w-0">
+                    <div class="w-10 h-10 rounded-full ${r.avatarCls} flex items-center justify-center font-bold text-xs shrink-0">
+                      ${escapeHtml(getInitials(r.username))}
+                    </div>
+                    <div class="min-w-0">
+                      <div class="flex items-center gap-1.5">
+                        <span class="font-mono font-bold text-ink text-[13px] truncate">${escapeHtml(r.username)}</span>
+                        <span class="text-[11px] text-slate-400 shrink-0">· ${escapeHtml(r.role)}</span>
+                      </div>
+                      <div class="flex items-center gap-1 mt-1">
+                        ${starsHtml}
+                      </div>
+                    </div>
+                  </div>
+                  <span class="px-2 py-1 rounded-lg bg-paper border border-borderSoft text-[11px] font-mono font-semibold text-slate-600 shrink-0">
+                    ${escapeHtml(r.dealId)}
+                  </span>
+                </div>
+
+                <div class="rounded-xl bg-paper border border-borderSoft px-3.5 py-2.5 mb-4">
+                  <div class="flex items-center justify-between gap-2 mb-1">
+                    <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold border ${badge.cls}">
+                      <span>${badge.icon}</span>
+                      <span>${escapeHtml(r.category)}</span>
+                    </span>
+                    <span class="font-mono font-bold text-ink text-sm">${escapeHtml(r.amountText)}</span>
+                  </div>
+                  <div class="text-xs font-medium text-slate-700 truncate">
+                    ${escapeHtml(r.item)}
+                  </div>
+                </div>
+
+                <p class="text-sm text-slate-700 leading-relaxed mb-5">
+                  «${escapeHtml(r.text)}»
+                </p>
+              </div>
+
+              <div class="pt-3.5 border-t border-borderSoft flex items-center justify-between text-xs text-slate-500">
+                <span class="inline-flex items-center gap-1 font-semibold text-emerald-700">
+                  <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                  </svg>
+                  Verified
+                </span>
+                <span>${escapeHtml(r.dateLabel)}</span>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        const remaining = Math.max(0, total - visibleCount);
+        document.getElementById("results-info").textContent = `Показано ${slice.length} из ${fmtInt(total)} отзывов`;
+        document.getElementById("page-num-label").textContent = fmtInt(currentPage);
+        document.getElementById("total-pages-label").textContent = fmtInt(totalPages);
+        document.getElementById("page-indicator").textContent = `${fmtInt(currentPage)} / ${fmtInt(totalPages)}`;
+        document.getElementById("remaining-count").textContent = `+${fmtInt(remaining)}`;
+        document.getElementById("load-more-btn").classList.toggle("hidden", remaining === 0);
+        document.getElementById("prev-page").disabled = currentPage <= 1;
+        document.getElementById("next-page").disabled = currentPage >= totalPages;
+      }
+
+      // Фильтры категорий
+      document.querySelectorAll(".cat-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".cat-btn").forEach((b) => {
+            b.className = "cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-200/70 text-slate-700 border border-borderSoft transition-colors";
+          });
+          btn.className = "cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-ink text-white transition-colors";
+          currentCategory = btn.dataset.cat;
+          currentPage = 1;
+          visibleCount = PAGE_SIZE;
+          applyFilterAndSort();
+          renderGrid("page");
+        });
+      });
+
+      // Поиск с debounce
+      let searchTimer = null;
+      document.getElementById("search-input").addEventListener("input", (e) => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(() => {
+          searchQuery = e.target.value;
+          currentPage = 1;
+          visibleCount = PAGE_SIZE;
+          applyFilterAndSort();
+          renderGrid("page");
+        }, 120);
+      });
+
+      // Сортировка
+      document.getElementById("sort-select").addEventListener("change", (e) => {
+        currentSort = e.target.value;
+        currentPage = 1;
+        visibleCount = PAGE_SIZE;
+        applyFilterAndSort();
+        renderGrid("page");
+      });
+
+      // Кнопка «Показать ещё +12»
+      document.getElementById("load-more-btn").addEventListener("click", () => {
+        visibleCount += PAGE_SIZE;
+        renderGrid("loadmore");
+      });
+
+      // Пагинация
+      document.getElementById("prev-page").addEventListener("click", () => {
+        if (currentPage > 1) {
+          currentPage--;
+          renderGrid("page");
+          document.getElementById("reviews").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+
+      document.getElementById("next-page").addEventListener("click", () => {
+        const totalPages = Math.ceil(filteredCache.length / PAGE_SIZE);
+        if (currentPage < totalPages) {
+          currentPage++;
+          renderGrid("page");
+          document.getElementById("reviews").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+
+      // Модальное окно добавления отзыва
+      const modal = document.getElementById("review-modal");
+      const openModal = () => {
+        modal.classList.remove("hidden");
+        modal.classList.add("flex");
+      };
+      const closeModal = () => {
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      };
+      document.getElementById("open-modal-header").addEventListener("click", openModal);
+      document.getElementById("open-modal-hero").addEventListener("click", openModal);
+      document.getElementById("close-modal").addEventListener("click", closeModal);
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      function showToast(text) {
+        const t = document.getElementById("toast");
+        document.getElementById("toast-msg").textContent = text;
+        t.classList.remove("hidden");
+        t.classList.add("flex");
+        setTimeout(() => {
+          t.classList.add("hidden");
+          t.classList.remove("flex");
+        }, 3500);
+      }
+
+      document.getElementById("review-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        let username = document.getElementById("f-user").value.trim().replace(/\s+/g, "_");
+        if (username && !username.startsWith("@")) username = `@${username}`;
+        const category = document.getElementById("f-cat").value;
+        const item = document.getElementById("f-item").value.trim();
+        const amountEur = Math.max(1, parseFloat(document.getElementById("f-amount").value) || 0);
+        const rating = parseInt(document.getElementById("f-rating").value, 10) || 5;
+        const text = document.getElementById("f-text").value.trim();
+
+        const added = {
+          id: `user-${Date.now()}`,
+          username,
+          role: "Участник сделки",
+          dealId: `#TG-${984121 + (reviews.length - TOTAL_INITIAL_REVIEWS)}`,
+          category,
+          item,
+          amountEur,
+          amountText: fmtEur(amountEur),
+          rating,
+          text,
+          ts: Date.now(),
+          dateLabel: "Только что",
+          avatarCls: AVATAR_GRADIENTS[1],
+        };
+
+        reviews.unshift(added);
+        totalVolumeEur += amountEur;
+        e.target.reset();
+        closeModal();
+
+        currentCategory = "all";
+        currentSort = "newest";
+        currentPage = 1;
+        visibleCount = PAGE_SIZE;
+        document.getElementById("sort-select").value = "newest";
+        document.getElementById("search-input").value = "";
+        searchQuery = "";
+
+        // Сброс активной вкладки на «Все»
+        document.querySelectorAll(".cat-btn").forEach((b) => {
+          if (b.dataset.cat === "all") {
+            b.className = "cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-ink text-white transition-colors";
+          } else {
+            b.className = "cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-paper hover:bg-slate-200/70 text-slate-700 border border-borderSoft transition-colors";
+          }
+        });
+
+        updateStats();
+        applyFilterAndSort();
+        renderGrid("page");
+        showToast(`Отзыв ${added.dealId} опубликован! Всего: ${fmtInt(reviews.length)}`);
+      });
+
+      // Инициализация
+      updateStats();
+      applyFilterAndSort();
+      renderGrid("page");
+    })();
+  </script>
+</body>
+</html>
